@@ -1,9 +1,9 @@
 {
   "NO_ELECTION": ["WA", "UT", "MT", "ND", "MO", "NJ", "DE", "IN", "KY", "WV", "VA", "NC", "MS", "LA"],
   "SAFE_D": ["CA", "HI", "NM", "CO", "MN", "IL", "MD", "PA", "NY", "CT", "RI", "MA"],
-  "LIKELY_D": ["AZ", "AK", "WI", "MI", "ME", "IA"],
-  "LEAN_D": ["OR", "GA", "OH"],
-  "LEAN_R": ["TX", "NV", "VT"],
-  "LIKELY_R": ["NE", "KS", "AL", "FL", "NH", "SC"],
+  "LIKELY_D": ["AZ", "AK", "WI", "MI", "ME", "IA", "OR"],
+  "LEAN_D": ["GA", "OH"],
+  "LEAN_R": ["TX", "NV", "VT", "KS"],
+  "LIKELY_R": ["NE", "AL", "FL", "NH", "SC"],
   "SAFE_R": ["ID", "WY", "SD", "OK", "AR", "TN"]
 }

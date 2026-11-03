@@ -26,7 +26,7 @@ window.MODEL_UPDATES = [
     note: "In South Carolina, recent reputable pollsters have shown a closer race than expected. Texas has had multiple recent polls showing Talarico maintaining his advantage, even into the last week of the race, with Paxton only having led in one poll this October.",
   },
   {
-    date: "2026-10-28",
+    date: "2026-11-01",
     title: "",
     chamber: "senate",
     changes: [
@@ -34,6 +34,16 @@ window.MODEL_UPDATES = [
       { race: "Louisiana", from: "safe-r", to: "likely-r" },
     ],
     note: "Kansas has rapidly shifted towards Democrat Adam Hamilton, who recently began leading in the polls by substantive margins. In Louisiana, Jamie Davis's has gained in the polls on Julia Letlow, but he is not likely to win the race.",
+  },
+  {
+    date: "2026-11-01",
+    title: "",
+    chamber: "governor",
+    changes: [
+      { race: "Oregon", from: "lean-d", to: "likely-d" },
+      { race: "Kansas", from: "likely-r", to: "lean-r" },
+    ],
+    note: "Oregon will not be a competitive race even though Tina Kotek is such a horrible candidate, since the wave is so big. Also, Kansas's gubernatorial election will be closer than I expected and the Democrat Cindy Holscher could win.",
   },
 ];
 
