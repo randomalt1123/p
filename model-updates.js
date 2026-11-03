@@ -31,8 +31,9 @@ window.MODEL_UPDATES = [
     chamber: "senate",
     changes: [
       { race: "Kansas", from: "lean-r", to: "lean-d" },
+      { race: "Louisiana", from: "safe-r", to: "likely-r" },
     ],
-    note: "Kansas has rapidly shifted towards Democrat Adam Hamilton, who recently began leading in the polls by substantive margins. He has run a very successful campaign in comparison to his opponent, Republican Roger Marshall.",
+    note: "Kansas has rapidly shifted towards Democrat Adam Hamilton, who recently began leading in the polls by substantive margins. In Louisiana, Jamie Davis's has gained in the polls on Julia Letlow, but he is not likely to win the race.",
   },
 ];
 
