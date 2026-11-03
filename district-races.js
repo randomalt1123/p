@@ -611,7 +611,7 @@
     "IA": ["Josh Turek", "Ashley Hinson", -1],
     "KS": ["Adam Hamilton", "Roger Marshall", 2],
     "KY": ["Charles Booker", "Andy Barr", -13],
-    "LA": ["Jamie Davis", "Julia Letlow", -19],
+    "LA": ["Jamie Davis", "Julia Letlow", -8],
     "ME": ["Troy Jackson", "Susan Collins", 4],
     "MA": ["Ed Markey", "John Deaton", 29],
     "MI": ["Abdul El-Sayed", "Mike Rogers", 3],

@@ -6,6 +6,6 @@
   "LIKELY_D": ["MN","NH","NC","GA"],
   "LEAN_D": ["ME","MI","AK","OH","TX","KS"],
   "LEAN_R": ["IA","SC","NE"],
-  "LIKELY_R": ["FL","MT","MS","ID"],
-  "SAFE_R": ["AL","AR","KY","LA","OK","SD","TN","WV","WY"]
+  "LIKELY_R": ["FL","MT","MS","ID","LA"],
+  "SAFE_R": ["AL","AR","KY","OK","SD","TN","WV","WY"]
 }
