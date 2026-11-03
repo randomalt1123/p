@@ -25,6 +25,15 @@ window.MODEL_UPDATES = [
     ],
     note: "In South Carolina, recent reputable pollsters have shown a closer race than expected. Texas has had multiple recent polls showing Talarico maintaining his advantage, even into the last week of the race, with Paxton only having led in one poll this October.",
   },
+  {
+    date: "2026-10-28",
+    title: "",
+    chamber: "senate",
+    changes: [
+      { race: "Kansas", from: "lean-r", to: "lean-d" },
+    ],
+    note: "Kansas has rapidly shifted towards Democrat Adam Hamilton, who recently began leading in the polls by substantive margins. He has run a very successful campaign in comparison to his opponent, Republican Roger Marshall.",
+  },
 ];
 
 (function () {

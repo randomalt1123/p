@@ -598,7 +598,7 @@
     "AR": ["Hallie Shoffner", "Tom Cotton", -16],
     "CO": ["John Hickenlooper", "Mark Baisley", 18],
     "DE": ["Chris Coons", "Michael Katz", 20],
-    "FL": ["Angie Nixon", "Ashley Moody", -6],
+    "FL": ["Angie Nixon", "Ashley Moody", -4],
     "GA": ["Jon Ossoff", "Mike Collins", 11],
     "ID": {
       candidates: [
@@ -609,14 +609,14 @@
     },
     "IL": ["Juliana Stratton", "Don Tracy", 16],
     "IA": ["Josh Turek", "Ashley Hinson", -1],
-    "KS": ["Adam Hamilton", "Roger Marshall", -2],
+    "KS": ["Adam Hamilton", "Roger Marshall", 2],
     "KY": ["Charles Booker", "Andy Barr", -13],
     "LA": ["Jamie Davis", "Julia Letlow", -19],
     "ME": ["Troy Jackson", "Susan Collins", 4],
     "MA": ["Ed Markey", "John Deaton", 29],
-    "MI": ["Abdul El-Sayed", "Mike Rogers", 5],
-    "MN": ["Peggy Flanagan", "Michele Tafoya", 12],
-    "MS": ["Scott Colom", "Cindy Hyde-Smith", -8],
+    "MI": ["Abdul El-Sayed", "Mike Rogers", 3],
+    "MN": ["Peggy Flanagan", "Michele Tafoya", 11],
+    "MS": ["Scott Colom", "Cindy Hyde-Smith", -6],
     "MT": {
       candidates: [
         { name: "Alani Bankhead", party: "D" },
@@ -635,12 +635,12 @@
     "NH": ["Chris Pappas", "John Sununu", 10],
     "NJ": ["Cory Booker", "Justin Murphy", 15],
     "NM": ["Ben Ray Luján", "Larry Marker", 13],
-    "NC": ["Roy Cooper", "Michael Whatley", 11],
-    "OH": ["Sherrod Brown", "Jon Husted", 2],
+    "NC": ["Roy Cooper", "Michael Whatley", 12],
+    "OH": ["Sherrod Brown", "Jon Husted", 3],
     "OK": ["N'Kiyla Jasmine Thomas", "Kevin Hern", -17],
     "OR": ["Jeff Merkley", "David Brock Smith", 16],
     "RI": ["Jack Reed", "Raymond McKay", 21],
-    "SC": ["Annie Andrews", "Darline Graham", -4],
+    "SC": ["Annie Andrews", "Darline Graham", -3],
     "SD": {
       candidates: [
         { name: "Brian Bengs", party: "I" },
@@ -649,7 +649,7 @@
       margin: -19,
     },
     "TN": ["Marquita Bradshaw", "Bill Hagerty", -22],
-    "TX": ["James Talarico", "Ken Paxton", 1],
+    "TX": ["James Talarico", "Ken Paxton", 3],
     "VA": ["Mark Warner", "Bert Mizusawa", 17],
     "WV": ["Rachel Fetty Anderson", "Shelley Moore Capito", -34],
     "WY": ["James W. Byrd", "Harriet Hageman", -36],
